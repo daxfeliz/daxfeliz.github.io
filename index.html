@@ -145,7 +145,7 @@
 				opacity: 0;
 				pointer-events: none;
 				transition: opacity 0.2s ease;
-				z-index: 100;
+				z-index: 10000;
 			}
 			.name-tooltip img {
 				height: 48px;
@@ -190,7 +190,7 @@
 				</div>
 				<div class="content">
 					<div class="inner">
-						<h1>Dax L. <span class="name-tip">Feliz<span class="name-tooltip"><img src="images/felix.png" alt="Felix the Cat" />Feliz — not Felix. Felix is a cat.</span></span>, PhD</h1>
+						<h1>Dax L. <span class="name-tip">Feliz<span class="name-tooltip"><img src="images/felix.png" alt="Felix the Cat" onerror="this.style.display='none'" />Feliz — not Felix. Felix is a cat.</span></span>, PhD</h1>
 						<p>Flatiron Research Fellow · Center for Computational Astrophysics, NYC<br>
 						Exoplanet transits · Stellar flares · M-dwarf photometry · TESS / PLATO pipelines</p>
 						<p style="font-size:0.85em; margin-top:0.5em;">
